@@ -373,7 +373,6 @@ ATGL,US,Alpha Technology Group Limited Class A Ordinary Shares,NASDAQ,stock
 ATHE,US,Alterity Therapeutics Limited American Depositary Shares,NASDAQ,stock
 ATHR,US,Aether Holdings Inc. Common Stock,NASDAQ,stock
 ATLC,US,Atlanticus Holdings Corporation Common Stock,NASDAQ,stock
-ATLCL,US,Atlanticus Holdings Corporation 6.125% Senior Notes due 2026,NASDAQ,stock
 ATLCP,US,Atlanticus Holdings Corporation 7.625% Series B Cumulative Perpetual Preferred Stock no par value per share,NASDAQ,stock
 ATLCZ,US,Atlanticus Holdings Corporation 9.25% Senior Notes due 2029,NASDAQ,stock
 ATLO,US,Ames National Corporation Common Stock,NASDAQ,stock
@@ -778,7 +777,6 @@ CDNA,US,CareDx Inc. Common Stock,NASDAQ,stock
 CDNL,US,Cardinal Infrastructure Group Inc. Class A Common Stock,NASDAQ,stock
 CDNS,US,Cadence Design Systems Inc. Common Stock,NASDAQ,stock
 CDRO,US,Codere Online Luxembourg S.A. Ordinary Shares,NASDAQ,stock
-CDROW,US,Codere Online Luxembourg S.A. Warrants,NASDAQ,stock
 CDT,US,CDT Equity Inc. Common Stock,NASDAQ,stock
 CDTG,US,CDT Environmental Technology Investment Holdings Limited ordinary shares,NASDAQ,stock
 CDTTW,US,CDT Equity Inc. Warrant,NASDAQ,stock
@@ -1328,7 +1326,7 @@ EVOX,US,Evolution Global Acquisition Corp Class A Ordinary Shares,NASDAQ,stock
 EVOXU,US,Evolution Global Acquisition Corp Units,NASDAQ,stock
 EVOXW,US,Evolution Global Acquisition Corp Warrants,NASDAQ,stock
 EVRG,US,Evergy Inc. Common Stock,NASDAQ,stock
-EVRL,US,Everli Global Holdings Inc. Class A Ordinary Shares,NASDAQ,stock
+EVRL,US,Everli Global Holdings Inc. Class A Common Stock,NASDAQ,stock
 EVRLW,US,Everli Global Holdings Inc.  Warrant,NASDAQ,stock
 EWAV,US,East West Ave Acquisition Corp. Common Stock,NASDAQ,stock
 EWAVR,US,East West Ave Acquisition Corp. Rights,NASDAQ,stock
@@ -1852,6 +1850,7 @@ HTHT,US,H World Group Limited American Depositary Shares,NASDAQ,stock
 HTLD,US,Heartland Express Inc. Common Stock,NASDAQ,stock
 HTLM,US,HomesToLife Ltd Ordinary Shares,NASDAQ,stock
 HTO,US,H2O America Common Stock,NASDAQ,stock
+HTOEU,US,H2O America Equity Units,NASDAQ,stock
 HTOO,US,Fusion Fuel Green PLC Class A Ordinary Shares,NASDAQ,stock
 HTZ,US,Hertz Global Holdings Inc Common Stock,NASDAQ,stock
 HTZWW,US,Hertz Global Holdings Inc Warrant,NASDAQ,stock
@@ -2689,6 +2688,7 @@ NKLR,US,Terra Innovatum Global N.V. Ordinary shares,NASDAQ,stock
 NKSH,US,National Bankshares Inc. Common Stock,NASDAQ,stock
 NKTR,US,Nektar Therapeutics  Common Stock,NASDAQ,stock
 NKTX,US,Nkarta Inc. Common Stock,NASDAQ,stock
+NLST,US,Netlist Inc.,NASDAQ,stock
 NMAD,US,Nomad Power Solutions Inc. Common Stock,NASDAQ,stock
 NMFC,US,New Mountain Finance Corporation Common Stock,NASDAQ,stock
 NMFCZ,US,New Mountain Finance Corporation 8.250% Notes due 2028,NASDAQ,stock
@@ -2986,7 +2986,6 @@ PAYX,US,Paychex Inc. Common Stock,NASDAQ,stock
 PBAM,US,Private Bancorp of America Inc. Common Stock,NASDAQ,stock
 PBFS,US,Pioneer Bancorp Inc. Common Stock,NASDAQ,stock
 PBHC,US,Pathfinder Bancorp Inc. Common Stock (MD),NASDAQ,stock
-PBK,US,PowerBank Corporation Common Stock,NASDAQ,stock
 PBLS,US,Parabilis Medicines Inc. Common Stock,NASDAQ,stock
 PBM,US,Psyence Biomedical Ltd. Common Shares,NASDAQ,stock
 PBMWW,US,Psyence Biomedical Ltd. Warrant,NASDAQ,stock

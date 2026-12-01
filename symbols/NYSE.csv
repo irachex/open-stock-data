@@ -409,7 +409,6 @@ BOH^A,US,Bank of Hawaii Corporation Depositary Shares Each Representing a 1/40th
 BOH^B,US,Bank of Hawaii Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of 8.000% Fixed Rate Non-Cumulative Perpetual Preferred Stock Series B,NYSE,stock
 BOOT,US,Boot Barn Holdings Inc. Common Stock,NYSE,stock
 BORR,US,Borr Drilling Limited Common Shares,NYSE,stock
-BOW,US,Bowhead Specialty Holdings Inc. Common Stock,NYSE,stock
 BOX,US,Box Inc. Class A Common Stock,NYSE,stock
 BP,US,BP p.l.c. Common Stock,NYSE,stock
 BPRE,US,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,NYSE,stock
@@ -680,7 +679,7 @@ CW,US,Curtiss-Wright Corporation Common Stock,NYSE,stock
 CWEN,US,Clearway Energy Inc. Class C Common Stock,NYSE,stock
 CWH,US,Camping World Holdings Inc. Class A Common Stock,NYSE,stock
 CWK,US,Cushman & Wakefield Ltd. Common Shares,NYSE,stock
-CWT,US,California Water Service Group Common Stock,NYSE,stock
+CWT,US,Watermark Utilities Common Stock,NYSE,stock
 CX,US,Cemex S.A.B. de C.V. Sponsored ADR,NYSE,stock
 CXM,US,Sprinklr Inc. Class A Common Stock,NYSE,stock
 CXT,US,Crane NXT Co. Common Stock,NYSE,stock
@@ -777,7 +776,6 @@ DUK,US,Duke Energy Corporation (Holding Company) Common Stock,NYSE,stock
 DUK^A,US,Duke Energy Corporation Depositary Shares each representing a 1/1000th interest in a share of 5.75% Series A Cumulative Redeemable Perpetual Preferred Stock,NYSE,stock
 DUKB,US,Duke Energy Corporation 5.625% Junior Subordinated Debentures due 2078,NYSE,stock
 DUKU,US,Duke Energy Corporation Corporate Units,NYSE,stock
-DV,US,DoubleVerify Holdings Inc. Common Stock,NYSE,stock
 DVA,US,DaVita Inc. Common Stock,NYSE,stock
 DVN,US,Devon Energy Corporation Common Stock,NYSE,stock
 DX,US,Dynex Capital Inc. Common Stock,NYSE,stock
@@ -1680,7 +1678,7 @@ NBHC,US,National Bank Holdings Corporation Common Stock,NYSE,stock
 NBR,US,Nabors Industries Ltd.,NYSE,stock
 NBXG,US,Neuberger Next Generation Connectivity Fund Inc. Common Stock,NYSE,stock
 NC,US,NACCO Industries Inc. Common Stock,NYSE,stock
-NCA,US,Nuveen California Municipal Value Fund,NYSE,stock
+NCA,US,Nuveen California Municipal Income Fund Common Stock,NYSE,stock
 NCDL,US,Nuveen Churchill Direct Lending Corp. Common Stock,NYSE,stock
 NCLH,US,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,NYSE,stock
 NCV,US,Virtus Convertible & Income Fund Common Shares of Beneficial Interest,NYSE,stock
@@ -1739,7 +1737,7 @@ NMT,US,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,NYSE,stoc
 NMZ,US,Nuveen Municipal High Income Opportunity Fund Common Stock $0.01 par value per share,NYSE,stock
 NNI,US,Nelnet Inc. Common Stock,NYSE,stock
 NNN,US,NNN REIT Inc. Common Stock,NYSE,stock
-NNY,US,Nuveen New York Municipal Value Fund Common Stock,NYSE,stock
+NNY,US,Nuveen New York Municipal Income Fund Common Stock,NYSE,stock
 NOA,US,North American Construction Group Ltd. Common Shares (no par),NYSE,stock
 NOAH,US,Noah Holdings Limited American Depositary Shares,NYSE,stock
 NOC,US,Northrop Grumman Corporation Common Stock,NYSE,stock
@@ -1976,6 +1974,7 @@ PNR,US,Pentair plc. Ordinary Share,NYSE,stock
 PNW,US,Pinnacle West Capital Corporation Common Stock,NYSE,stock
 POR,US,Portland General Electric Co Common Stock,NYSE,stock
 PORT,US,Southport Acquisition Corp. II Class A Ordinary Shares,NYSE,stock
+PORT.U,US,Southport Acquisition Corp. II Units each consisting of one Class A ordinary share and one-third of one redeemable warrant,NYSE,stock
 PORT.WS,US,Southport Acquisition Corp. II Redeemable warrants each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50,NYSE,stock
 POST,US,Post Holdings Inc. Common Stock,NYSE,stock
 PPG,US,PPG Industries Inc. Common Stock,NYSE,stock
@@ -2173,6 +2172,7 @@ SAH,US,Sonic Automotive Inc. Common Stock,NYSE,stock
 SAJ,US,Saratoga Investment Corp 8.00% Notes due 2027,NYSE,stock
 SAM,US,Boston Beer Company Inc. (The) Common Stock,NYSE,stock
 SAMO,US,Samos Energy Acquisition Corporation Class A Ordinary Shares,NYSE,stock
+SAMO.U,US,Samos Energy Acquisition Corporation Units each consisting of one Class A Ordinary Share and one-half of one Warrant,NYSE,stock
 SAMO.WS,US,Samos Energy Acquisition Corporation Warrants each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share,NYSE,stock
 SAN,US,Banco Santander S.A. Sponsored ADR (Spain),NYSE,stock
 SAP,US,SAP  SE ADS,NYSE,stock
@@ -2192,6 +2192,7 @@ SBS,US,Companhia de saneamento Basico Do Estado De Sao Paulo - Sabesp American D
 SBSI,US,Southside Bancshares Inc. Common Stock,NYSE,stock
 SBSW,US,D/B/A Sibanye-Stillwater Limited ADS,NYSE,stock
 SBXE,US,SilverBox Corp V Class A Ordinary Shares,NYSE,stock
+SBXE.U,US,SilverBox Corp V Units each consisting of one Class A Ordinary Share and one-third of one redeemable warrant,NYSE,stock
 SBXE.WS,US,SilverBox Corp V Redeemable warrants each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50,NYSE,stock
 SCCO,US,Southern Copper Corporation Common Stock,NYSE,stock
 SCD,US,LMP Capital and Income Fund Inc. Common Stock,NYSE,stock
