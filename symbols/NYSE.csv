@@ -51,7 +51,6 @@ AEM,US,Agnico Eagle Mines Limited Common Stock,NYSE,stock
 AEO,US,American Eagle Outfitters Inc. Common Stock,NYSE,stock
 AER,US,AerCap Holdings N.V. Ordinary Shares,NYSE,stock
 AERO,US,Grupo Aeromexico S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares),NYSE,stock
-AES,US,The AES Corporation Common Stock,NYSE,stock
 AESI,US,Atlas Energy Solutions Inc. Common Stock,NYSE,stock
 AEXA,US,American Exceptionalism Acquisition Corp. A Class A Ordinary Shares,NYSE,stock
 AFB,US,AllianceBernstein National Municipal Income Fund Inc,NYSE,stock
@@ -452,6 +451,7 @@ BW^A,US,Babcock & Wilcox Enterprises Inc. 7.75% Series A Cumulative Perpetual Pr
 BWA,US,BorgWarner Inc. Common Stock,NYSE,stock
 BWG,US,BrandywineGLOBAL Global Income Opportunities Fund Inc.,NYSE,stock
 BWIV,US,Blue Water Acquisition Corp. IV Class A Ordinary Shares,NYSE,stock
+BWIV.U,US,Blue Water Acquisition Corp. IV Units each consisting of one Class A ordinary share and one-half of one redeemable warrant,NYSE,stock
 BWIV.WS,US,Blue Water Acquisition Corp. IV Warrants entitling the holder to purchase one Class A ordinary share at a price of $11.50 per share,NYSE,stock
 BWLP,US,BW LPG Limited Common Shares,NYSE,stock
 BWMX,US,Betterware de Mexico S.A.P.I. de C.V. Ordinary Shares,NYSE,stock
@@ -614,6 +614,7 @@ CON,US,Concentra Group Holdings Parent Inc. Common Stock,NYSE,stock
 COOK,US,Traeger Inc. Common Stock,NYSE,stock
 COP,US,ConocoPhillips Common Stock,NYSE,stock
 COPL,US,Copley Acquisition Corp Ordinary Shares,NYSE,stock
+COPL.U,US,Copley Acquisition Corp Units each consisting of one ordinary share and one-half warrant,NYSE,stock
 COPL.WS,US,Copley Acquisition Corp Redeemable warrants each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50,NYSE,stock
 COR,US,Cencora Inc. Common Stock,NYSE,stock
 COSO,US,CoastalSouth Bancshares Inc. Common Stock,NYSE,stock
@@ -1246,7 +1247,6 @@ HYAC.WS,US,Haymaker Acquisition Corp V Redeemable warrants each whole warrant ex
 HYI,US,Western Asset High Yield Opportunity Fund Inc. Common Stock,NYSE,stock
 HYT,US,Blackrock Corporate High Yield Fund Inc. Common Stock,NYSE,stock
 HZN,US,Bright Horizon Energy Corporation Common Stock,NYSE,stock
-HZO,US,MarineMax Inc.  (FL) Common Stock,NYSE,stock
 IAG,US,Iamgold Corporation Ordinary Shares,NYSE,stock
 IBM,US,International Business Machines Corporation Common Stock,NYSE,stock
 IBN,US,ICICI Bank Limited Common Stock,NYSE,stock
@@ -1665,6 +1665,7 @@ MYE,US,Myers Industries Inc. Common Stock,NYSE,stock
 MYI,US,Blackrock MuniYield Quality Fund III Inc Common Stock,NYSE,stock
 MYN,US,Blackrock MuniYield New York Quality Fund Inc.Common Stock,NYSE,stock
 MZYX,US,MOZAYYX Acquisition Corp. Class A Ordinary Shares,NYSE,stock
+MZYX.U,US,MOZAYYX Acquisition Corp. Units each consisting of one Class A ordinary share and one-quarter of one redeemable warrant,NYSE,stock
 MZYX.WS,US,MOZAYYX Acquisition Corp. Redeemable warrants each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50,NYSE,stock
 NABL,US,N-able Inc. Common Stock,NYSE,stock
 NAC,US,Nuveen California Quality Municipal Income Fund,NYSE,stock
@@ -1702,6 +1703,7 @@ NEU,US,NewMarket Corp Common Stock,NYSE,stock
 NEXA,US,Nexa Resources S.A. Common Shares,NYSE,stock
 NFG,US,National Fuel Gas Company Common Stock,NYSE,stock
 NFJ,US,Virtus Dividend Interest & Premium Strategy Fund Common Shares of Beneficial Interest,NYSE,stock
+NG,US,NovaGold Corp Voting Common Stock,NYSE,stock
 NGG,US,National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares,NYSE,stock
 NGL,US,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,NYSE,stock
 NGL^B,US,NGL ENERGY PARTNERS LP 9.00% Class B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units representing limited partnership interests,NYSE,stock
@@ -1885,7 +1887,7 @@ PBH,US,Prestige Consumer Healthcare Inc. Common Stock,NYSE,stock
 PBI,US,Pitney Bowes Inc. Common Stock,NYSE,stock
 PBI^B,US,Pitney Bowes Inc 6.70% Notes Due 2043,NYSE,stock
 PBR,US,Petroleo Brasileiro S.A. Petrobras ADS,NYSE,stock
-PBT,US,Permian Basin Royalty Trust Common Stock,NYSE,stock
+PBT,US,PBT Land and Minerals Inc. Class A Common Stock,NYSE,stock
 PCF,US,High Income Securities Fund Common Stock,NYSE,stock
 PCG,US,Pacific Gas & Electric Co. Common Stock,NYSE,stock
 PCG^X,US,PG&E Corp 6.000% Series A Mandatory Convertible Preferred Stock,NYSE,stock
@@ -2163,6 +2165,7 @@ S,US,SentinelOne Inc. Class A Common Stock,NYSE,stock
 SA,US,Seabridge Gold Inc. Common Shares New,NYSE,stock
 SABA,US,Saba Capital Income & Opportunities Fund II Shares of Beneficial Interest,NYSE,stock
 SAC,US,Safeguard Acquisition Corp. Class A Ordinary Shares,NYSE,stock
+SAC.U,US,Safeguard Acquisition Corp. Units each consisting of one Class A ordinary share and one-half of one redeemable warrant,NYSE,stock
 SAC.WS,US,Safeguard Acquisition Corp. Warrants each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share,NYSE,stock
 SAFE,US,Safehold Inc. New Common Stock,NYSE,stock
 SAGU,US,Shreya Acquisition Group Class A Ordinary Shares,NYSE,stock
@@ -2330,7 +2333,6 @@ SSB,US,SouthState Bank Corporation Common Stock,NYSE,stock
 SSD,US,Simpson Manufacturing Company Inc. Common Stock,NYSE,stock
 SSL,US,Sasol Ltd. American Depositary Shares,NYSE,stock
 SSMR,US,Sunshine Silver Mining & Refining Company Common Stock,NYSE,stock
-SST,US,System1 Inc. Class A Common Stock,NYSE,stock
 SSTK,US,Shutterstock Inc. Common Stock,NYSE,stock
 ST,US,Sensata Technologies Holding plc Ordinary Shares,NYSE,stock
 STAG,US,Stag Industrial Inc. Common Stock,NYSE,stock
@@ -2558,8 +2560,6 @@ UZE,US,Array Digital Infrastructure Inc. 5.500% Senior Notes due 2070,NYSE,stock
 UZF,US,Array Digital Infrastructure Inc. 5.500% Senior Notes due 2070,NYSE,stock
 V,US,Visa Inc.,NYSE,stock
 VAC,US,Marriott Vacations Worldwide Corporation Common Stock,NYSE,stock
-VAL,US,Valaris Limited Common Shares,NYSE,stock
-VAL.WS,US,Valaris Limited Warrants,NYSE,stock
 VALE,US,VALE S.A.  American Depositary Shares Each Representing one common share,NYSE,stock
 VATE,US,INNOVATE Corp. Common Stock,NYSE,stock
 VBF,US,Invesco Bond Fund Common Stock,NYSE,stock
@@ -2680,6 +2680,7 @@ WNC,US,Wabash National Corporation Common Stock,NYSE,stock
 WOLF,US,Wolfspeed Inc. Common Stock New,NYSE,stock
 WOR,US,Worthington Enterprises Inc. Common Shares,NYSE,stock
 WPAC,US,White Pearl Acquisition Corp. Class A Ordinary Shares,NYSE,stock
+WPAC.U,US,White Pearl Acquisition Corp. Units each consisting of one Class A ordinary share and one right to receive one-fifth (1/5) of one Class A ordinary share,NYSE,stock
 WPC,US,W. P. Carey Inc. REIT,NYSE,stock
 WPM,US,Wheaton Precious Metals Corp Common Shares (Canada),NYSE,stock
 WPP,US,WPP plc American Depositary Shares,NYSE,stock
