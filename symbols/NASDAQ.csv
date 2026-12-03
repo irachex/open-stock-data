@@ -141,6 +141,7 @@ AGNCZ,US,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th In
 AGNT,US,AGNT Inc. Common Stock,NASDAQ,stock
 AGPU,US,Axe Compute Inc. Common Stock,NASDAQ,stock
 AGRZ,US,Agroz Inc. Class A Ordinary Shares,NASDAQ,stock
+AGXI,US,Ace Green Holdings Inc. Common Stock,NASDAQ,stock
 AGYS,US,Agilysys Inc. Common Stock (DE),NASDAQ,stock
 AHCO,US,AdaptHealth Corp. Common Stock,NASDAQ,stock
 AHG,US,Akso Health Group ADS,NASDAQ,stock
@@ -204,6 +205,7 @@ ALMU,US,Aeluma Inc. Common Stock,NASDAQ,stock
 ALNT,US,Allient Inc. Common Stock,NASDAQ,stock
 ALNY,US,Alnylam Pharmaceuticals Inc. Common Stock,NASDAQ,stock
 ALOV,US,Aldabra 4 Liquidity Opportunity Vehicle Inc. Class A Ordinary Shares,NASDAQ,stock
+ALOVU,US,Aldabra 4 Liquidity Opportunity Vehicle Inc. Units,NASDAQ,stock
 ALOVW,US,Aldabra 4 Liquidity Opportunity Vehicle Inc. Warrants,NASDAQ,stock
 ALOY,US,REalloys Inc. Common Stock,NASDAQ,stock
 ALP,US,Alpha Compute Corp Ordinary Shares,NASDAQ,stock
@@ -689,7 +691,6 @@ BZ,US,KANZHUN LIMITED American Depository Shares,NASDAQ,stock
 BZAI,US,Blaize Holdings Inc. Common Stock,NASDAQ,stock
 BZAIW,US,Blaize Holdings Inc. Warrants,NASDAQ,stock
 BZFD,US,BuzzFeed Inc. Class A Common Stock,NASDAQ,stock
-BZFDW,US,BuzzFeed Inc. Warrant,NASDAQ,stock
 BZUN,US,Baozun Inc. American Depositary Shares,NASDAQ,stock
 CAAS,US,China Automotive Systems Inc. Ordinary Share,NASDAQ,stock
 CABA,US,Cabaletta Bio Inc. Common Stock,NASDAQ,stock
@@ -864,7 +865,6 @@ CIGL,US,Concorde International Group Ltd Class A Ordinary Shares,NASDAQ,stock
 CIIT,US,Tianci International Inc. Common Stock,NASDAQ,stock
 CINF,US,Cincinnati Financial Corporation Common Stock,NASDAQ,stock
 CING,US,Cingulate Inc. Common Stock,NASDAQ,stock
-CINGW,US,Cingulate Inc. Warrants,NASDAQ,stock
 CIRC,US,Circle8 Group Inc. Common Stock,NASDAQ,stock
 CISO,US,CISO Global Inc. Common Stock,NASDAQ,stock
 CISS,US,C3is Inc. Common Stock,NASDAQ,stock
@@ -2014,9 +2014,6 @@ IPVVW,US,InterPrivate Investment Partners V Inc. Warrants,NASDAQ,stock
 IPW,US,iPower Inc. Common Stock,NASDAQ,stock
 IPWR,US,Ideal Power Inc. Common Stock,NASDAQ,stock
 IPX,US,IperionX Limited American Depositary Share,NASDAQ,stock
-IPXG,US,Inflection Point Acquisition Corp. VII Class A Ordinary Shares,NASDAQ,stock
-IPXGU,US,Inflection Point Acquisition Corp. VII Unit,NASDAQ,stock
-IPXGW,US,Inflection Point Acquisition Corp. VII Warrant,NASDAQ,stock
 IQ,US,iQIYI Inc. American Depositary Shares,NASDAQ,stock
 IQMX,US,IQM Quantum Computers Oyj American Depositary Shares,NASDAQ,stock
 IQMXW,US,IQM Quantum Computers Oyj Warrants to purchase American Depositary Shares,NASDAQ,stock
@@ -3037,7 +3034,6 @@ PHVS,US,Pharvaris N.V. Ordinary Shares,NASDAQ,stock
 PI,US,Impinj Inc. Common Stock,NASDAQ,stock
 PICS,US,PicS N.V. Class A Common Shares,NASDAQ,stock
 PIII,US,P3 Health Partners Inc. Class A Common Stock,NASDAQ,stock
-PIIIW,US,P3 Health Partners Inc. Warrant,NASDAQ,stock
 PKBK,US,Parke Bancorp Inc. Common Stock,NASDAQ,stock
 PKOH,US,Park-Ohio Holdings Corp. Common Stock,NASDAQ,stock
 PLAB,US,Photronics Inc. Common Stock,NASDAQ,stock
@@ -3143,6 +3139,7 @@ PSQL,US,Pasqal Holding SA Ordinary Share,NASDAQ,stock
 PSQLW,US,Pasqal Holding SA Warrant,NASDAQ,stock
 PTAC,US,Patriot Acquisition Corp. Class A Ordinary Shares,NASDAQ,stock
 PTACU,US,Patriot Acquisition Corp. Units,NASDAQ,stock
+PTACW,US,Patriot Acquisition Corp. Warrants,NASDAQ,stock
 PTC,US,PTC Inc. Common Stock,NASDAQ,stock
 PTCT,US,PTC Therapeutics Inc. Common Stock,NASDAQ,stock
 PTEN,US,Patterson-UTI Energy Inc. Common Stock,NASDAQ,stock
@@ -3210,6 +3207,7 @@ QVCG,US,QVC Group Inc. Common Stock,NASDAQ,stock
 QXL,US,Quantum X Labs Inc. Common Stock,NASDAQ,stock
 RACC,US,Research Alliance Corporation III Class A Ordinary Shares,NASDAQ,stock
 RACD,US,Research Alliance Corporation IV Class A Ordinary Shares,NASDAQ,stock
+RACV,US,Research Alliance Corporation V Ordinary Shares,NASDAQ,stock
 RADX,US,Radiopharm Theranostics Limited American Depositary Shares,NASDAQ,stock
 RAIL,US,FreightCar America Inc. Common Stock,NASDAQ,stock
 RAIN,US,Rain Enhancement Technologies Holdco Inc. Class A Common Stock,NASDAQ,stock
@@ -3418,6 +3416,7 @@ SBCWW,US,SBC Medical Group Holdings Incorporated Warrants,NASDAQ,stock
 SBET,US,Sharplink Inc. Common Stock,NASDAQ,stock
 SBFG,US,SB Financial Group Inc. Common Stock,NASDAQ,stock
 SBFM,US,Sunshine Biopharma Inc. Common Stock,NASDAQ,stock
+SBFMW,US,Sunshine Biopharma Inc. Warrant,NASDAQ,stock
 SBGI,US,Sinclair Inc. Class A Common Stock,NASDAQ,stock
 SBLK,US,Star Bulk Carriers Corp. Common Shares,NASDAQ,stock
 SBRA,US,Sabra Health Care REIT Inc. Common Stock,NASDAQ,stock
@@ -3538,7 +3537,6 @@ SLDB,US,Solid Biosciences Inc. Common Stock,NASDAQ,stock
 SLDE,US,Slide Insurance Holdings Inc. Common Stock,NASDAQ,stock
 SLDP,US,Solid Power Inc. Class A Common Stock,NASDAQ,stock
 SLDPW,US,Solid Power Inc. Warrant,NASDAQ,stock
-SLE,US,Super League Enterprise Inc. Common Stock,NASDAQ,stock
 SLGB,US,Smart Logistics Global Limited Class A Ordinary Shares,NASDAQ,stock
 SLGL,US,Sol-Gel Technologies Ltd. Ordinary Shares,NASDAQ,stock
 SLM,US,SLM Corporation Common Stock,NASDAQ,stock
@@ -3770,7 +3768,6 @@ TDWDR,US,Tailwind 2.0 Acquisition Corp. Rights,NASDAQ,stock
 TDWDU,US,Tailwind 2.0 Acquisition Corp. Unit,NASDAQ,stock
 TEAD,US,Teads Holding Co. Common Stock,NASDAQ,stock
 TEAM,US,Atlassian Corporation Class A Common Stock,NASDAQ,stock
-TECH,US,Bio-Techne Corp Common Stock,NASDAQ,stock
 TECX,US,Tectonic Therapeutic Inc. Common Stock,NASDAQ,stock
 TELA,US,TELA Bio Inc. Common Stock,NASDAQ,stock
 TELO,US,Telomir Pharmaceuticals Inc. Common Stock,NASDAQ,stock
