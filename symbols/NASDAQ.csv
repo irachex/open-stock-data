@@ -759,7 +759,6 @@ CCEC,US,Capital Clean Energy Carriers Corp. Common Share,NASDAQ,stock
 CCEP,US,Coca-Cola Europacific Partners plc Ordinary Shares,NASDAQ,stock
 CCG,US,Cheche Group Inc. Class A Ordinary Shares,NASDAQ,stock
 CCGWW,US,Cheche Group Inc. Warrant,NASDAQ,stock
-CCHH,US,CCH Holdings Ltd Class A Ordinary Shares,NASDAQ,stock
 CCII,US,Cohen Circle Acquisition Corp. II Class A Ordinary Shares,NASDAQ,stock
 CCIIU,US,Cohen Circle Acquisition Corp. II Unit,NASDAQ,stock
 CCIIW,US,Cohen Circle Acquisition Corp. II Warrant,NASDAQ,stock
@@ -1232,7 +1231,7 @@ EGHAR,US,EGH Acquisition Corp. Rights,NASDAQ,stock
 EGHAU,US,EGH Acquisition Corp. Unit,NASDAQ,stock
 EGHT,US,8x8 Inc Common Stock,NASDAQ,stock
 EH,US,EHang Holdings Limited ADS,NASDAQ,stock
-EHGO,US,Eshallgo Inc. Class A Ordinary Shares,NASDAQ,stock
+EHGO,US,Eshallgo International Inc Class A Ordinary Shares,NASDAQ,stock
 EHLD,US,Euroholdings Ltd. Common Stock,NASDAQ,stock
 EHTH,US,eHealth Inc. Common Stock,NASDAQ,stock
 EIKN,US,Eikon Therapeutics Inc. Common Stock,NASDAQ,stock
@@ -1245,6 +1244,8 @@ ELMT,US,The Elmet Group Co. Common Stock,NASDAQ,stock
 ELOG,US,Eastern International Ltd. Ordinary Shares,NASDAQ,stock
 ELOX,US,Eloxx Pharmaceuticals Inc. Common Stock,NASDAQ,stock
 ELPW,US,Elong Power Holding Limited Class A Ordinary Shares,NASDAQ,stock
+ELRY,US,Elroy Air Inc. Common Stock,NASDAQ,stock
+ELRYW,US,Elroy Air Inc. Warrants,NASDAQ,stock
 ELTK,US,Eltek Ltd. Ordinary Shares,NASDAQ,stock
 ELTX,US,Elicio Therapeutics Inc. Common Stock,NASDAQ,stock
 ELUT,US,Elutia Inc. Class A Common Stock,NASDAQ,stock
@@ -2924,7 +2925,6 @@ OXLCL,US,Oxford Lane Capital Corp. 6.75% Notes due 2031,NASDAQ,stock
 OXLCM,US,Oxford Lane Capital Corp. Preferred Stock Shares 8.25% Series 2031,NASDAQ,stock
 OXLCN,US,Oxford Lane Capital Corp. 7.125% Series 2029 Term Preferred Stock,NASDAQ,stock
 OXLCO,US,Oxford Lane Capital Corp. Preferred Stock Shares 6.00% Series 2029,NASDAQ,stock
-OXLCZ,US,Oxford Lane Capital Corp. 5.00% Notes due 2027,NASDAQ,stock
 OXSQ,US,Oxford Square Capital Corp. Common Stock,NASDAQ,stock
 OXSQG,US,Oxford Square Capital Corp. 5.50% Notes due 2028,NASDAQ,stock
 OXSQH,US,Oxford Square Capital Corp. 7.75% Notes due 2030,NASDAQ,stock
@@ -3682,6 +3682,7 @@ SUMAR,US,SUMA Acquisition Corporation Rights,NASDAQ,stock
 SUMAU,US,SUMA Acquisition Corporation Units,NASDAQ,stock
 SUNE,US,SUNation Energy Inc. Common Stock,NASDAQ,stock
 SUNS,US,Sunrise Realty Trust Inc. Common Stock,NASDAQ,stock
+SUPA,US,Superplanet Inc. Common Stock,NASDAQ,stock
 SUPN,US,Supernus Inc. Common Stock,NASDAQ,stock
 SUPX,US,SuperX AI Technology Limited Ordinary Shares,NASDAQ,stock
 SURG,US,SurgePays Inc. Common Stock,NASDAQ,stock
