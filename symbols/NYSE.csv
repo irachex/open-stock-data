@@ -82,16 +82,11 @@ AHL^F,US,Aspen Insurance Holdings Limited Depositary Shares each representing a 
 AHR,US,American Healthcare REIT Inc. Common Stock,NYSE,stock
 AHRT,US,AH Realty Trust Inc. Common Stock,NYSE,stock
 AHRT^A,US,AH Realty Trust Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock,NYSE,stock
-AHT,US,Ashford Hospitality Trust Inc Common Stock,NYSE,stock
-AHT^D,US,Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock,NYSE,stock
-AHT^F,US,Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock,NYSE,stock
-AHT^G,US,Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock,NYSE,stock
-AHT^H,US,Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock,NYSE,stock
-AHT^I,US,Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock,NYSE,stock
 AI,US,C3.ai Inc. Class A Common Stock,NYSE,stock
 AIG,US,American International Group Inc. New Common Stock,NYSE,stock
 AII,US,American Integrity Insurance Group Inc. Common Stock,NYSE,stock
 AIIA,US,AI Infrastructure Acquisition Corp. Class A Ordinary Shares,NYSE,stock
+AIIA.U,US,AI Infrastructure Acquisition Corp. Units each consisting of one Class A Ordinary Share and one Right,NYSE,stock
 AIN,US,Albany International Corporation Common Stock,NYSE,stock
 AIO,US,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,NYSE,stock
 AIR,US,AAR Corp. Common Stock,NYSE,stock
@@ -298,6 +293,7 @@ BCO,US,Brinks Company (The) Common Stock,NYSE,stock
 BCS,US,Barclays PLC Common Stock,NYSE,stock
 BCSF,US,Bain Capital Specialty Finance Inc. Common Stock,NYSE,stock
 BCSS,US,Bain Capital GSS Investment Corp. Class A Ordinary Shares,NYSE,stock
+BCSS.U,US,Bain Capital GSS Investment Corp. Units each consisting of one Class A Ordinary Share and one-fifth of one redeemable warrant,NYSE,stock
 BCSS.WS,US,Bain Capital GSS Investment Corp. Redeemable warrants each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50,NYSE,stock
 BCX,US,BlackRock Resources Common Shares of Beneficial Interest,NYSE,stock
 BDC,US,Belden Inc Common Stock,NYSE,stock
@@ -1239,6 +1235,7 @@ HWM,US,Howmet Aerospace Inc. Common Stock,NYSE,stock
 HXL,US,Hexcel Corporation Common Stock,NYSE,stock
 HY,US,Hyster-Yale Inc. Class A common stock,NYSE,stock
 HYAC,US,Haymaker Acquisition Corp V Class A Ordinary Shares,NYSE,stock
+HYAC.U,US,Haymaker Acquisition Corp V Units each consisting of one Class A ordinary share and one-third of one redeemable warrant,NYSE,stock
 HYAC.WS,US,Haymaker Acquisition Corp V Redeemable warrants each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50,NYSE,stock
 HYI,US,Western Asset High Yield Opportunity Fund Inc. Common Stock,NYSE,stock
 HYT,US,Blackrock Corporate High Yield Fund Inc. Common Stock,NYSE,stock
@@ -1326,7 +1323,7 @@ JELD,US,JELD-WEN Holding Inc. Common Stock,NYSE,stock
 JENA,US,Jena Acquisition Corporation II Class A Ordinary Shares,NYSE,stock
 JENA.U,US,Jena Acquisition Corporation II Units each consisting of one Class A ordinary share and one right,NYSE,stock
 JFR,US,Nuveen Floating Rate Income Fund Common Stock,NYSE,stock
-JGH,US,Nuveen Global High Income Fund Common Shares of Beneficial Interest,NYSE,stock
+JGH,US,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,NYSE,stock
 JHI,US,John Hancock Investors Trust Common Stock,NYSE,stock
 JHS,US,John Hancock Income Securities Trust Common Stock,NYSE,stock
 JHX,US,James Hardie Industries plc. Ordinary Shares,NYSE,stock
@@ -1663,7 +1660,7 @@ MZYX.U,US,MOZAYYX Acquisition Corp. Units each consisting of one Class A ordinar
 MZYX.WS,US,MOZAYYX Acquisition Corp. Redeemable warrants each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50,NYSE,stock
 NABL,US,N-able Inc. Common Stock,NYSE,stock
 NAC,US,Nuveen California Quality Municipal Income Fund,NYSE,stock
-NAD,US,Nuveen Quality Municipal Income Fund Common Stock,NYSE,stock
+NAD,US,Nuveen Municipal Income Fund Shares of Beneficial Interest,NYSE,stock
 NAN,US,Nuveen New York Quality Municipal Income Fund Common Stock,NYSE,stock
 NAT,US,Nordic American Tankers Limited Common Stock,NYSE,stock
 NATL,US,NCR Atleos Corporation Common Stock,NYSE,stock
@@ -1683,7 +1680,7 @@ NCZ^A,US,Virtus Convertible & Income Fund II 5.50% Series A Cumulative Preferred
 NDMO,US,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficial Interest,NYSE,stock
 NE,US,Noble Corporation plc A Ordinary Shares,NYSE,stock
 NE.WS,US,Noble Corporation plc Tranche 1 Warrants,NYSE,stock
-NEA,US,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,NYSE,stock
+NEA,US,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,NYSE,stock
 NEE,US,NextEra Energy Inc. Common Stock,NYSE,stock
 NEE^N,US,NextEra Energy Capital Holdings Inc. Series N Junior Subordinated Debentures due March 1 2079,NYSE,stock
 NEE^S,US,NextEra Energy Inc. 7.299% Corporate Units,NYSE,stock
@@ -1725,7 +1722,7 @@ NMAI,US,Nuveen Multi-Asset Income Fund Common Shares of Beneficial Interest,NYSE
 NMAX,US,Newsmax Inc. Class B Common Stock,NYSE,stock
 NMCO,US,Nuveen Municipal Credit Opportunities Fund Common Shares,NYSE,stock
 NMG,US,Nouveau Monde Graphite Inc. Common Shares,NYSE,stock
-NMI,US,Nuveen Municipal Income Fund Inc. Common Stock,NYSE,stock
+NMI,US,Nuveen Municipal High Income Fund Inc. Common Stock,NYSE,stock
 NMM,US,Navios Maritime Partners LP Common Units Representing Limited Partner Interests,NYSE,stock
 NMR,US,Nomura Holdings Inc ADR American Depositary Shares,NYSE,stock
 NMS,US,Nuveen Minnesota Quality Municipal Income Fund,NYSE,stock
@@ -1744,7 +1741,7 @@ NOV,US,NOV Inc. Common Stock,NYSE,stock
 NOW,US,ServiceNow Inc. Common Stock,NYSE,stock
 NP,US,Neptune Insurance Holdings Inc. Class A Common Stock,NYSE,stock
 NPB,US,Northpointe Bancshares Inc. Common Stock,NYSE,stock
-NPCT,US,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,NYSE,stock
+NPCT,US,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,NYSE,stock
 NPFD,US,Nuveen Variable Rate Preferred & Income Fund Common Shares,NYSE,stock
 NPK,US,National Presto Industries Inc. Common Stock,NYSE,stock
 NPKI,US,NPK International Inc. Common Stock,NYSE,stock
@@ -1764,6 +1761,8 @@ NRUC,US,National Rural Utilities Cooperative Finance Corporation 5.500% Subordin
 NSC,US,Norfolk Southern Corporation Common Stock,NYSE,stock
 NSP,US,Insperity Inc. Common Stock,NYSE,stock
 NTB,US,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,NYSE,stock
+NTH,US,Nth Cycle Holdings Inc. Common Stock,NYSE,stock
+NTH.WS,US,Nth Cycle Holdings Inc. Class 1 redeemable warrants each exercisable for one Class A ordinary share at an exercise price of $11.50,NYSE,stock
 NTR,US,Nutrien Ltd. Common Shares,NYSE,stock
 NTST,US,NetSTREIT Corp. Common Stock,NYSE,stock
 NU,US,Nu Holdings Ltd. Class A Ordinary Shares,NYSE,stock

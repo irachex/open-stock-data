@@ -41,6 +41,7 @@ ACDC,US,ProFrac Holding Corp. Class A Common Stock,NASDAQ,stock
 ACET,US,Adicet Bio Inc. Common Stock,NASDAQ,stock
 ACFN,US,Acorn Energy Inc. Common Stock,NASDAQ,stock
 ACGC,US,ACP Holdings Acquisition Corp. Class A Ordinary Shares,NASDAQ,stock
+ACGCU,US,ACP Holdings Acquisition Corp. Units,NASDAQ,stock
 ACGCW,US,ACP Holdings Acquisition Corp. Warrants,NASDAQ,stock
 ACGL,US,Arch Capital Group Ltd. Common Stock,NASDAQ,stock
 ACGLN,US,Arch Capital Group Ltd. Depositary Shares each Representing a 1/1000th Interest in a 4.550% Non-Cumulative Preferred Share Series G,NASDAQ,stock
@@ -1363,6 +1364,7 @@ FBIOP,US,Fortress Biotech Inc. 9.375% Series A Cumulative Redeemable Perpetual P
 FBIZ,US,First Business Financial Services Inc. Common Stock,NASDAQ,stock
 FBLA,US,FB Bancorp Inc. Common Stock,NASDAQ,stock
 FBLG,US,FibroBiologics Inc. Common Stock,NASDAQ,stock
+FBLLU,US,Football Manager SPAC Inc. Units,NASDAQ,stock
 FBNC,US,First Bancorp Common Stock,NASDAQ,stock
 FBYD,US,Falcon's Beyond Global Inc. Class A Common Stock,NASDAQ,stock
 FBYDP,US,Falcon's Beyond Global Inc. 11% Series B Cumulative Convertible Preferred Stock,NASDAQ,stock
@@ -1389,6 +1391,7 @@ FDMMW,US,Freedom Metals Acquisition Corp. Warrants,NASDAQ,stock
 FDMT,US,4D Molecular Therapeutics Inc. Common Stock,NASDAQ,stock
 FDSB,US,Fifth District Bancorp Inc. Common Stock,NASDAQ,stock
 FDUS,US,Fidus Investment Corporation Common Stock,NASDAQ,stock
+FDVS,US,Foodverse Holding Limited Class A Ordinary Shares,NASDAQ,stock
 FEAM,US,5E Advanced Materials Inc. Common Stock,NASDAQ,stock
 FEBO,US,Fenbo Holdings Limited Class A Ordinary Shares,NASDAQ,stock
 FEIM,US,Frequency Electronics Inc. Common Stock,NASDAQ,stock
@@ -1517,7 +1520,6 @@ FTH,US,Faeth Therapeutics Inc. Common Stock,NASDAQ,stock
 FTHA,US,Forefront Tech Holdings Acquisition Corp Class A Ordinary Shares,NASDAQ,stock
 FTHAU,US,Forefront Tech Holdings Acquisition Corp Unit,NASDAQ,stock
 FTHAW,US,Forefront Tech Holdings Acquisition Corp Warrant,NASDAQ,stock
-FTHM,US,Fathom Holdings Inc. Common Stock,NASDAQ,stock
 FTLF,US,FitLife Brands Inc. Common Stock,NASDAQ,stock
 FTNT,US,Fortinet Inc. Common Stock,NASDAQ,stock
 FTRE,US,Fortrea Holdings Inc. Common Stock,NASDAQ,stock
@@ -2876,7 +2878,7 @@ OPHI,US,OptiPhi Computing Ltd. Ordinary Shares,NASDAQ,stock
 OPI,US,Office Properties Income Trust Common shares of beneficial interest,NASDAQ,stock
 OPK,US,OPKO Health Inc. Common Stock,NASDAQ,stock
 OPNW,US,OpenWorld Inc. Common Stock,NASDAQ,stock
-OPRA,US,Opera Limited American Depositary Shares,NASDAQ,stock
+OPRA,US,Opera Limited Ordinary Shares,NASDAQ,stock
 OPRT,US,Oportun Financial Corporation Common Stock,NASDAQ,stock
 OPRX,US,OptimizeRx Corporation Common Stock,NASDAQ,stock
 OPTH,US,Optimi Health Corp. Common Shares,NASDAQ,stock
@@ -3778,7 +3780,6 @@ TENX,US,Tenax Therapeutics Inc. Common Stock,NASDAQ,stock
 TER,US,Teradyne Inc. Common Stock,NASDAQ,stock
 TFSL,US,TFS Financial Corporation Common Stock,NASDAQ,stock
 TGHL,US,The GrowHub Limited Class A Ordinary Shares,NASDAQ,stock
-TGL,US,Treasure Global Inc. Common Stock,NASDAQ,stock
 TGTX,US,TG Therapeutics Inc. Common Stock,NASDAQ,stock
 TH,US,Target Hospitality Corp. Common Stock,NASDAQ,stock
 THCH,US,TH International Limited Ordinary shares,NASDAQ,stock
@@ -3877,6 +3878,7 @@ TSAT,US,Telesat Corporation Class A Common Shares and Class B Variable Voting Sh
 TSBK,US,Timberland Bancorp Inc. Common Stock,NASDAQ,stock
 TSCO,US,Tractor Supply Company Common Stock,NASDAQ,stock
 TSEM,US,Tower Semiconductor Ltd. Ordinary Shares,NASDAQ,stock
+TSGB,US,Treasure Global Inc. Common Stock,NASDAQ,stock
 TSHA,US,Taysha Gene Therapies Inc. Common Stock,NASDAQ,stock
 TSLA,US,Tesla Inc. Common Stock,NASDAQ,stock
 TSSI,US,TSS Inc. Common Stock,NASDAQ,stock
