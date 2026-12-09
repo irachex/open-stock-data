@@ -118,9 +118,6 @@ AETR,US,Aetherion Technologies Inc. Common Shares,NASDAQ,stock
 AEVA,US,Aeva Technologies Inc. Common Stock,NASDAQ,stock
 AEYE,US,AudioEye Inc. Common Stock,NASDAQ,stock
 AFCG,US,Advanced Flower Capital Inc. Common Stock,NASDAQ,stock
-AFJK,US,Aimei Health Technology Co. Ltd Ordinary Share,NASDAQ,stock
-AFJKR,US,Aimei Health Technology Co. Ltd Right,NASDAQ,stock
-AFJKU,US,Aimei Health Technology Co. Ltd Unit,NASDAQ,stock
 AFRI,US,Forafric Global PLC Ordinary Shares,NASDAQ,stock
 AFRIW,US,Forafric Global PLC Warrants,NASDAQ,stock
 AFRM,US,Affirm Holdings Inc. Class A Common Stock,NASDAQ,stock
@@ -505,7 +502,6 @@ BENFW,US,Beneficient Warrant,NASDAQ,stock
 BETR,US,Better Home & Finance Holding Company Class A Common Stock,NASDAQ,stock
 BETRW,US,Better Home & Finance Holding Company Warrant,NASDAQ,stock
 BFC,US,Bank First Corporation Common Stock,NASDAQ,stock
-BFLR,US,BlueFlare Inc. Common Stock,NASDAQ,stock
 BFRG,US,Bullfrog AI Holdings Inc. Common Stock,NASDAQ,stock
 BFRGW,US,Bullfrog AI Holdings Inc. Warrants,NASDAQ,stock
 BFRI,US,Biofrontera Inc. Common Stock,NASDAQ,stock
@@ -2063,7 +2059,6 @@ JAKK,US,JAKKS Pacific Inc. Common Stock,NASDAQ,stock
 JANX,US,Janux Therapeutics Inc. Common Stock,NASDAQ,stock
 JATT,US,JATT II Acquisition Corp Ordinary Shares,NASDAQ,stock
 JAZZ,US,Jazz Pharmaceuticals plc Common Stock (Ireland),NASDAQ,stock
-JBDI,US,JBDI Holdings Limited Class A Ordinary Shares,NASDAQ,stock
 JBHT,US,J.B. Hunt Transport Services Inc. Common Stock,NASDAQ,stock
 JBIO,US,Jade Biosciences Inc. Common Stock,NASDAQ,stock
 JBLU,US,JetBlue Airways Corporation Common Stock,NASDAQ,stock
@@ -2163,7 +2158,7 @@ KRNT,US,Kornit Digital Ltd. Ordinary Shares,NASDAQ,stock
 KRNY,US,Kearny Financial Corp Common Stock,NASDAQ,stock
 KROS,US,Keros Therapeutics Inc. Common Stock,NASDAQ,stock
 KRRO,US,Korro Bio Inc. Common Stock,NASDAQ,stock
-KRSA,US,Korsana Biosciences Inc. Common Stock,NASDAQ,stock
+KRSA,US,Korsana Biosciences Inc. Ordinary Shares,NASDAQ,stock
 KRT,US,Karat Packaging Inc. Common Stock,NASDAQ,stock
 KRUS,US,Kura Sushi USA Inc. Class A Common Stock,NASDAQ,stock
 KRYS,US,Krystal Biotech Inc. Common Stock,NASDAQ,stock
@@ -2585,6 +2580,7 @@ MYXXW,US,Maywood Acquisition Corp. 2 Warrants,NASDAQ,stock
 MZTI,US,The Marzetti Company Common Stock,NASDAQ,stock
 NA,US,Nano Labs Ltd Class A Ordinary Shares,NASDAQ,stock
 NAAS,US,NaaS Technology Inc. American Depositary Shares,NASDAQ,stock
+NACB,US,ODNB Financial Corporation,NASDAQ,stock
 NAGE,US,Niagen Bioscience Inc. Common Stock,NASDAQ,stock
 NAII,US,Natural Alternatives International Inc. Common Stock,NASDAQ,stock
 NAKA,US,Nakamoto Inc. Common Stock,NASDAQ,stock
@@ -2849,8 +2845,8 @@ OMCL,US,Omnicell Inc. Common Stock ($0.001 par value),NASDAQ,stock
 OMDA,US,Omada Health Inc. Common Stock,NASDAQ,stock
 OMER,US,Omeros Corporation Common Stock,NASDAQ,stock
 OMEX,US,Odyssey Marine Exploration Inc. Common Stock,NASDAQ,stock
-OMH,US,Ohmyhome Limited Class A Ordinary Shares,NASDAQ,stock
 OMSE,US,OMS Energy Technologies Inc. Ordinary Shares,NASDAQ,stock
+OMSW,US,Ohmyswift Limited Class A Ordinary Shares,NASDAQ,stock
 ON,US,ON Semiconductor Corporation Common Stock,NASDAQ,stock
 ONB,US,Old National Bancorp Common Stock,NASDAQ,stock
 ONBPO,US,Old National Bancorp Depositary Shares Each Representing a 1/40th Interest in a Share of Series C Preferred Stock,NASDAQ,stock
@@ -3302,6 +3298,7 @@ RILYT,US,BRC Group Holdings Inc. 6.00% Senior Notes Due 2028,NASDAQ,stock
 RILYZ,US,BRC Group Holdings Inc. 5.25% Senior Notes due 2028,NASDAQ,stock
 RIME,US,Algorhythm Holdings Inc. Common Stock,NASDAQ,stock
 RIOT,US,Riot Platforms Inc. Common Stock,NASDAQ,stock
+RITR,US,Reitar Logtech Holdings Limited Class A Ordinary shares,NASDAQ,stock
 RIVN,US,Rivian Automotive Inc. Class A Common Stock,NASDAQ,stock
 RJET,US,Republic Airways Holdings Inc. Common Stock,NASDAQ,stock
 RKDA,US,Arcadia Biosciences Inc. Common Stock,NASDAQ,stock
@@ -3538,7 +3535,6 @@ SLBT,US,SL Science Holding Limited Ordinary Shares,NASDAQ,stock
 SLDB,US,Solid Biosciences Inc. Common Stock,NASDAQ,stock
 SLDE,US,Slide Insurance Holdings Inc. Common Stock,NASDAQ,stock
 SLDP,US,Solid Power Inc. Class A Common Stock,NASDAQ,stock
-SLDPW,US,Solid Power Inc. Warrant,NASDAQ,stock
 SLGB,US,Smart Logistics Global Limited Class A Ordinary Shares,NASDAQ,stock
 SLGL,US,Sol-Gel Technologies Ltd. Ordinary Shares,NASDAQ,stock
 SLM,US,SLM Corporation Common Stock,NASDAQ,stock
@@ -3693,6 +3689,7 @@ SVAQU,US,Silicon Valley Acquisition Corp. Units,NASDAQ,stock
 SVAQW,US,Silicon Valley Acquisition Corp. Warrants,NASDAQ,stock
 SVC,US,Service Properties Trust Common Shares of Beneficial Interest,NASDAQ,stock
 SVCC,US,Stellar V Capital Corp. Class A Ordinary Shares,NASDAQ,stock
+SVCCU,US,Stellar V Capital Corp. Unit,NASDAQ,stock
 SVCCW,US,Stellar V Capital Corp. Warrant,NASDAQ,stock
 SVCO,US,Silvaco Group Inc. Common Stock,NASDAQ,stock
 SVIA,US,Silvia Inc. Common Stock,NASDAQ,stock
@@ -4280,4 +4277,5 @@ ZURA,US,Zura Bio Limited Class A Ordinary Shares,NASDAQ,stock
 ZVRA,US,Zevra Therapeutics Inc. Common Stock,NASDAQ,stock
 ZYBT,US,Zhengye Biotechnology Holding Limited Class A Ordinary Shares,NASDAQ,stock
 ZYME,US,Zymeworks Inc. Common Stock,NASDAQ,stock
+ZYMX,US,JBDI Holdings Limited Class A Ordinary Shares,NASDAQ,stock
 ZYN,US,PTL LTD Class A Ordinary Shares,NASDAQ,stock
