@@ -346,9 +346,6 @@ ASMB,US,Assembly Biosciences Inc. Common Stock,NASDAQ,stock
 ASML,US,ASML Holding N.V. New York Registry Shares,NASDAQ,stock
 ASND,US,Ascendis Pharma A/S Ordinary Share,NASDAQ,stock
 ASO,US,Academy Sports and Outdoors Inc. Common Stock,NASDAQ,stock
-ASPC,US,A SPAC III Acquisition Corp. Class A Ordinary Shares,NASDAQ,stock
-ASPCR,US,A SPAC III Acquisition Corp. Right,NASDAQ,stock
-ASPCU,US,A SPAC III Acquisition Corp. Unit,NASDAQ,stock
 ASPE,US,Aspen Neuroscience Inc. Common Stock,NASDAQ,stock
 ASPI,US,ASP Isotopes Inc. Common Stock,NASDAQ,stock
 ASPS,US,Altisource Portfolio Solutions S.A. Common Stock,NASDAQ,stock
@@ -514,6 +511,8 @@ BGLC,US,BioNexus Gene Lab Corp Common stock,NASDAQ,stock
 BGLWW,US,Blue Gold Limited Warrant,NASDAQ,stock
 BGM,US,BGM Group Ltd. Class A Ordinary Shares,NASDAQ,stock
 BGMS,US,Bio Green Med Solution Inc. Common Stock,NASDAQ,stock
+BHAI,US,BHAV Acquisition Corp II Class A Ordinary Shares,NASDAQ,stock
+BHAIR,US,BHAV Acquisition Corp II Rights,NASDAQ,stock
 BHAIU,US,BHAV Acquisition Corp II Unit,NASDAQ,stock
 BHAV,US,BHAV Acquisition Corp Class A Ordinary Shares,NASDAQ,stock
 BHAVR,US,BHAV Acquisition Corp Rights,NASDAQ,stock
@@ -559,7 +558,7 @@ BLKB,US,Blackbaud Inc. Common Stock,NASDAQ,stock
 BLLN,US,BillionToOne Inc. Class A Common Stock,NASDAQ,stock
 BLMN,US,Bloomin' Brands Inc. Common Stock,NASDAQ,stock
 BLNE,US,Beeline Holdings Inc. Common Stock,NASDAQ,stock
-BLNK,US,Blink Charging Co. Common Stock,NASDAQ,stock
+BLNK,US,Blink Energy Co. Common Stock,NASDAQ,stock
 BLRK,US,Bluerock Acquisition Corp. Class A Ordinary Shares,NASDAQ,stock
 BLRKU,US,Bluerock Acquisition Corp. Unit,NASDAQ,stock
 BLRKW,US,Bluerock Acquisition Corp. Warrants,NASDAQ,stock
@@ -2057,7 +2056,6 @@ JACK,US,Jack In The Box Inc. Common Stock,NASDAQ,stock
 JAGX,US,Jaguar Health Inc. Common Stock,NASDAQ,stock
 JAKK,US,JAKKS Pacific Inc. Common Stock,NASDAQ,stock
 JANX,US,Janux Therapeutics Inc. Common Stock,NASDAQ,stock
-JATT,US,JATT II Acquisition Corp Ordinary Shares,NASDAQ,stock
 JAZZ,US,Jazz Pharmaceuticals plc Common Stock (Ireland),NASDAQ,stock
 JBHT,US,J.B. Hunt Transport Services Inc. Common Stock,NASDAQ,stock
 JBIO,US,Jade Biosciences Inc. Common Stock,NASDAQ,stock
@@ -2180,7 +2178,6 @@ KYMR,US,Kymera Therapeutics Inc. Common Stock,NASDAQ,stock
 KYNB,US,Kyntra Bio Inc. Common Stock,NASDAQ,stock
 KYTX,US,Kyverna Therapeutics Inc. Common Stock,NASDAQ,stock
 KZIA,US,Kazia Therapeutics Limited American Depositary Shares,NASDAQ,stock
-LAB,US,Standard BioTools Inc. Common Stock,NASDAQ,stock
 LABT,US,Lakewood-Amedex Biotherapeutics Inc. Common Stock,NASDAQ,stock
 LAES,US,SEALSQ Corp Ordinary Shares,NASDAQ,stock
 LAFA,US,LaFayette Acquisition Corp. Ordinary Share,NASDAQ,stock
@@ -2580,7 +2577,7 @@ MYXXW,US,Maywood Acquisition Corp. 2 Warrants,NASDAQ,stock
 MZTI,US,The Marzetti Company Common Stock,NASDAQ,stock
 NA,US,Nano Labs Ltd Class A Ordinary Shares,NASDAQ,stock
 NAAS,US,NaaS Technology Inc. American Depositary Shares,NASDAQ,stock
-NACB,US,ODNB Financial Corporation,NASDAQ,stock
+NACB,US,National Capital Bancorp Inc. Common Stock,NASDAQ,stock
 NAGE,US,Niagen Bioscience Inc. Common Stock,NASDAQ,stock
 NAII,US,Natural Alternatives International Inc. Common Stock,NASDAQ,stock
 NAKA,US,Nakamoto Inc. Common Stock,NASDAQ,stock
@@ -3810,6 +3807,7 @@ TLS,US,Telos Corporation Common Stock,NASDAQ,stock
 TLSA,US,Tiziana Life Sciences Ltd. Common Shares,NASDAQ,stock
 TLSI,US,TriSalus Life Sciences Inc. Common Stock,NASDAQ,stock
 TLSIW,US,TriSalus Life Sciences Inc. Warrant,NASDAQ,stock
+TLWR,US,Talawar Tx Inc. Common stock,NASDAQ,stock
 TLX,US,Telix Pharmaceuticals Limited American Depositary Shares,NASDAQ,stock
 TMC,US,TMC the metals company Inc. Common Stock,NASDAQ,stock
 TMCI,US,Treace Medical Concepts Inc. Common Stock,NASDAQ,stock
@@ -3854,6 +3852,7 @@ TRGSU,US,TRG Latin America Acquisitions Corp. Units,NASDAQ,stock
 TRI,US,Thomson Reuters Corporation Common Shares,NASDAQ,stock
 TRIB,US,Trinity Biotech plc American Depositary Shares,NASDAQ,stock
 TRIP,US,TripAdvisor Inc. Common Stock,NASDAQ,stock
+TRLN,US,Treeline Biosciences Inc. Common Stock,NASDAQ,stock
 TRMB,US,Trimble Inc. Common Stock,NASDAQ,stock
 TRMD,US,TORM plc Class A Common Stock,NASDAQ,stock
 TRMK,US,Trustmark Corporation Common Stock,NASDAQ,stock
