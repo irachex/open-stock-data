@@ -713,6 +713,7 @@ DFIN,US,Donnelley Financial Solutions Inc. Common Stock,NYSE,stock
 DFP,US,Flaherty & Crumrine Dynamic Preferred and Income Fund Inc. Common Stock,NYSE,stock
 DG,US,Dollar General Corporation Common Stock,NYSE,stock
 DGAC,US,Disciplined Growth Acquisition Corporation Class A Ordinary Shares,NYSE,stock
+DGAC.U,US,Disciplined Growth Acquisition Corporation Units each consisting of one Class A Ordinary Share and one Right,NYSE,stock
 DGX,US,Quest Diagnostics Incorporated Common Stock,NYSE,stock
 DHF,US,BNY Mellon High Yield Strategies Fund Common Stock,NYSE,stock
 DHI,US,D.R. Horton Inc. Common Stock,NYSE,stock
@@ -1307,7 +1308,6 @@ IVT,US,InvenTrust Properties Corp. Common Stock,NYSE,stock
 IVZ,US,Invesco Ltd Common Stock,NYSE,stock
 IX,US,ORIX Corporation American Depositary Shares,NYSE,stock
 J,US,Jacobs Solutions Inc. Common Stock,NYSE,stock
-JACS,US,Jackson Acquisition Company II Class A Ordinary Shares,NYSE,stock
 JAN,US,Janus Living Inc. Class A-1 Common Stock,NYSE,stock
 JBGS,US,JBG SMITH Properties Common Shares,NYSE,stock
 JBI,US,Janus International Group Inc. Common Stock,NYSE,stock
@@ -1360,7 +1360,6 @@ KEN,US,Kenon Holdings Ltd. Ordinary Shares,NYSE,stock
 KEP,US,Korea Electric Power Corporation Common Stock,NYSE,stock
 KEX,US,Kirby Corporation Common Stock,NYSE,stock
 KEY,US,KeyCorp Common Stock,NYSE,stock
-KEY^I,US,KeyCorp Depositary Shares Each Representing a 1/40th Ownership Interest in a Share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock Series E,NYSE,stock
 KEY^J,US,KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock Series F,NYSE,stock
 KEY^K,US,KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock Series G,NYSE,stock
 KEY^L,US,KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock Series H,NYSE,stock
@@ -1800,6 +1799,7 @@ OBDC,US,Blue Owl Capital Corporation Common Stock,NYSE,stock
 OC,US,Owens Corning Inc Common Stock New,NYSE,stock
 OCAC,US,Ocean Capital Acquisition Corporation Ordinary Shares,NYSE,stock
 OCAC.U,US,Ocean Capital Acquisition Corporation Units each consisting of one Class A Ordinary Share one redeemable Warrant and one Right,NYSE,stock
+OCAC.WS,US,Ocean Capital Acquisition Corporation Warrants each exercisable for one ordinary share,NYSE,stock
 ODC,US,Oil-Dri Corporation Of America Common Stock,NYSE,stock
 OEC,US,Orion S.A. Common Shares,NYSE,stock
 OFG,US,OFG Bancorp Common Stock,NYSE,stock
@@ -1807,7 +1807,6 @@ OFRM,US,Once Upon a Farm PBC Common Stock,NYSE,stock
 OGC,US,OceanaGold Corporation Common Shares,NYSE,stock
 OGE,US,OGE Energy Corp Common Stock,NYSE,stock
 OGG,US,Osisko Gold Group Inc. Common Shares,NYSE,stock
-OGN,US,Organon & Co. Common Stock,NYSE,stock
 OGS,US,ONE Gas Inc. Common Stock,NYSE,stock
 OHI,US,Omega Healthcare Investors Inc. Common Stock,NYSE,stock
 OI,US,O-I Glass Inc. Common Stock,NYSE,stock
@@ -1945,6 +1944,7 @@ PLGO,US,Pelagos Insurance Capital Limited Common Shares,NYSE,stock
 PLNT,US,Planet Fitness Inc. Common Stock,NYSE,stock
 PLOW,US,Douglas Dynamics Inc. Common Stock,NYSE,stock
 PLUN,US,Plutonian Acquisition Corp II Class A Ordinary Shares,NYSE,stock
+PLUN.U,US,Plutonian Acquisition Corp II Units each consisting of one Class A Ordinary Share and one right entitling the holder to one-fourth of one Class A Ordinary Share,NYSE,stock
 PM,US,Philip Morris International Inc Common Stock,NYSE,stock
 PML,US,Pimco Municipal Income Fund II Common Shares of Beneficial Interest,NYSE,stock
 PMM,US,Franklin Managed Municipal Income Trust Shares of Beneficial Interest,NYSE,stock
@@ -2043,6 +2043,7 @@ QXO^B,US,QXO Inc.  Depositary Shares each representing a 1/20th interest in a sh
 R,US,Ryder System Inc. Common Stock,NYSE,stock
 RA,US,Brookfield Real Assets Income Fund Inc. Common Stock,NYSE,stock
 RAC,US,Rithm Acquisition Corp. Class A Ordinary Shares,NYSE,stock
+RAC.U,US,Rithm Acquisition Corp. Units (each consists of one Class A Ordinary Share and one-third of one redeemable Warrant),NYSE,stock
 RAC/WS,US,Rithm Acquisition Corp.,NYSE,stock
 RACE,US,Ferrari N.V. Common Shares,NYSE,stock
 RAL,US,Ralliant Corporation Common Stock,NYSE,stock
@@ -2274,7 +2275,6 @@ SNDA,US,Sonida Senior Living Inc. Common Stock,NYSE,stock
 SNDR,US,Schneider National Inc. Common Stock,NYSE,stock
 SNN,US,Smith & Nephew SNATS Inc. Common Stock,NYSE,stock
 SNOW,US,Snowflake Inc. Common Stock,NYSE,stock
-SNUS^H,US,Santander Holdings USA Inc. Depositary Shares Each Representing a 1/1000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series H,NYSE,stock
 SNX,US,TD SYNNEX Corporation Common Stock,NYSE,stock
 SO,US,Southern Company (The) Common Stock,NYSE,stock
 SOBO,US,South Bow Corporation Common Shares,NYSE,stock
@@ -2332,7 +2332,6 @@ STAG,US,Stag Industrial Inc. Common Stock,NYSE,stock
 STC,US,Stewart Information Services Corporation Common Stock,NYSE,stock
 STDN,US,Standard Nuclear Inc. Class A Common Stock,NYSE,stock
 STE,US,STERIS plc (Ireland) Ordinary Shares,NYSE,stock
-STEM,US,Stem Inc. Class A Common Stock,NYSE,stock
 STEW,US,SRH Total Return Fund Inc. Common Stock,NYSE,stock
 STG,US,Sunlands Technology Group American Depositary Shares representing Class A ordinary shares,NYSE,stock
 STK,US,Columbia Seligman Premium Technology Growth Fund Inc,NYSE,stock
